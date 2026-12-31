@@ -1,0 +1,34 @@
+{
+    "version": "0.0.379",
+    "description": "Ember - a desktop browser for 5ch (Japanese bulletin board)",
+    "homepage": "https://ember-5ch.pages.dev/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/kiyohken2000/5ch-browser-template/releases/download/v0.0.379/ember-win-x64.zip",
+            "hash": "cd0cdd56f038e3024dc3608edb64bf83e634e80101fb5b1f679c08422d2b2144"
+        }
+    },
+    "shortcuts": [
+        [
+            "ember.exe",
+            "Ember"
+        ]
+    ],
+    "persist": "data",
+    "checkver": {
+        "url": "https://ember-5ch.pages.dev/latest.json",
+        "jsonpath": "$.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/kiyohken2000/5ch-browser-template/releases/download/v$version/ember-win-x64.zip"
+            }
+        },
+        "hash": {
+            "url": "https://ember-5ch.pages.dev/latest.json",
+            "jsonpath": "$.platforms.windows-x64.sha256"
+        }
+    }
+}
